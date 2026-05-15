@@ -1,0 +1,7 @@
+{
+  "cupom": {
+    "amount": "10",
+    "discount_type": "fixed_cart",
+    "description": "Cupom criado via automação Cypress"
+  }
+}
